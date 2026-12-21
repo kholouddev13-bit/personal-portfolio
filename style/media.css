@@ -1,0 +1,48 @@
+@media (max-width: 992px){
+  .hero-grid{ grid-template-columns:1fr; text-align:center; }
+  .hero-buttons, .hero-tags{ justify-content:center; }
+  .about-grid{ grid-template-columns:1fr; }
+  .skills-grid{ grid-template-columns:repeat(2,1fr); }
+  .portfolio-grid{ grid-template-columns:repeat(2,1fr); }
+  .highlights-row{ grid-template-columns:repeat(2,1fr); }
+  .contact-grid{ grid-template-columns:1fr; }
+  .footer-grid{ grid-template-columns:1fr 1fr; }
+}
+
+
+@media (max-width: 768px){
+  .burger{ display:flex; }
+
+  .nav-links{
+    position:fixed; top:70px; right:0; left:0;
+    background:var(--bg-card); border-bottom:1px solid var(--border);
+    flex-direction:column; align-items:center; gap:0;
+    max-height:0; overflow:hidden; transition:max-height .35s ease;
+  }
+  .nav-links.open{ max-height:400px; }
+  .nav-links li{ width:100%; text-align:center; }
+  .nav-links a{ display:block; padding:16px 0; border-bottom:1px solid var(--border); }
+
+  .hero-name{ font-size:2.4rem; }
+  .stats-row{ grid-template-columns:1fr 1fr; }
+  .stats-row .stat-box:last-child{ grid-column:span 2; }
+
+  .skills-grid{ grid-template-columns:1fr; }
+  .portfolio-grid{ grid-template-columns:1fr; }
+  .highlights-row{ grid-template-columns:1fr; }
+  .footer-grid{ grid-template-columns:1fr; }
+
+  .car-arrow{ display:none; }
+
+  .gear-btn{ padding:10px 6px; }
+}
+
+
+@media (max-width: 480px){
+  .section{ padding:70px 16px; }
+  .hero-ring{ width:250px; height:250px; }
+  .hero-photo{ width:200px; height:200px; font-size:4rem; }
+  .hero-name{ font-size:2rem; }
+  .section-title{ font-size:1.8rem; }
+  .customize-panel{ width:88vw; left:-90vw; }
+}
